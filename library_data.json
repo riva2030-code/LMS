@@ -1,0 +1,87 @@
+{
+  "books": [
+    {
+      "id": "b76e041d",
+      "title": "garden",
+      "author": "hj",
+      "total_copies": 5,
+      "isbn": null,
+      "category": null
+    },
+    {
+      "id": "d5c3004a",
+      "title": "rope",
+      "author": "gg",
+      "total_copies": 1,
+      "isbn": null,
+      "category": null
+    }
+  ],
+  "members": [
+    {
+      "id": "9bd86a8d",
+      "name": "ram",
+      "phone": "9876453829",
+      "email": null,
+      "joined_on": "2026-11-24"
+    },
+    {
+      "id": "139a4552",
+      "name": "hari",
+      "phone": "9863278291",
+      "email": null,
+      "joined_on": "2026-11-24"
+    }
+  ],
+  "loans": [
+    {
+      "id": "8cf1c0a6",
+      "book_id": "d5c3004a",
+      "member_id": "9bd86a8d",
+      "fine": 0,
+      "issued_on": "2026-11-17",
+      "due_on": "2026-12-06",
+      "returned_on": "2026-11-23"
+    },
+    {
+      "id": "04a5a95b",
+      "book_id": "b76e041d",
+      "member_id": "139a4552",
+      "fine": 0,
+      "issued_on": "2026-11-17",
+      "due_on": "2026-11-27",
+      "returned_on": "2026-11-23"
+    },
+    {
+      "id": "847b13f6",
+      "book_id": "b76e041d",
+      "member_id": "9bd86a8d",
+      "fine": 0,
+      "issued_on": "2026-11-23",
+      "due_on": "2026-11-24",
+      "returned_on": null
+    },
+    {
+      "id": "debb223e",
+      "book_id": "b76e041d",
+      "member_id": "9bd86a8d",
+      "issued_on": "2026-11-24",
+      "due_on": "2026-12-08",
+      "returned_on": "2026-11-24",
+      "fine": 0.0
+    }
+  ],
+  "reservations": [],
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "080d974c8eb0de35$2d3eeeb41c67db2a6473cc0409d864f00935b2b403050b14394044a20d6e6122",
+      "role": "admin"
+    },
+    {
+      "username": "librarian",
+      "password_hash": "fb4eb9d4c27e6eaa$414b24dfa218199255512e4c3c7c400577657e2a271927e52ac92e769b492958",
+      "role": "librarian"
+    }
+  ]
+}
